@@ -1,5 +1,5 @@
 
-![NIAS banner black small](https://github.com/TeichArmband35/nias-logos/blob/main/Logos/NIASbanner_black.png)
+![NIAS banner small](https://github.com/TeichArmband35/nias-logos/blob/main/Logos/NIASbanner.png)
 
 # Servuuuuuus 🍺 
 Im Pille, a guy from Germany.
@@ -15,3 +15,4 @@ Tools I really enjoy using for my projects include: WebStorm (the goat)
 - I love coffee
 - I *like* sirens
 
+![NIAS banner](https://github.com/TeichArmband35/nias-logos/blob/main/Logos/NIASbanner_big.png)
