@@ -1,6 +1,4 @@
 
-![NIAS banner small](https://github.com/TeichArmband35/nias-logos/blob/main/Logos/NIASbanner.png)
-
 # Servuuuuuus 🍺 
 Im Pille, a guy from Germany.
 
