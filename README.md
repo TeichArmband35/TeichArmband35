@@ -4,11 +4,11 @@
 # Servuuuuuus 🍺 
 Im Pille, a guy from Germany.
 
-Im currently working on a few projects, which are JavaScript based.
+Im currently working on a few projects, which are JavaScript based. (hate me all you want, Ill keep using it duh)
 
-Im the founder and (only) programmer of NIAS!
+Im the founder and (only) programmer of NIAS (woah)
 
-Tools I really enjoy using for my projects include: WebStorm, yeah probably that was it
+Tools I really enjoy using for my projects include: WebStorm (the goat)
 
 #### Fun Facts:
 - SIX DAYS OF FIRE, ONE DAY OF REST (only the real goats know the song)
